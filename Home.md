@@ -11,6 +11,7 @@ My initial thought is to post links to repositories along with some context of w
 - create first repo _post
 - update about page
 - update landing page
+- add category cover page
 
 ## Bugs
 
