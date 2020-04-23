@@ -8,10 +8,8 @@ My initial thought is to post links to repositories along with some context of w
 
 ## Enhancements
 
-- create first repo _post
-- update about page
-- update landing page
-- add category cover page - [inspiration](https://kylewbanks.com/blog/creating-category-pages-in-jekyll-without-plugins)
+- update about page to be more relevant
+- improve category page introductions
 
 ## Bugs
 
